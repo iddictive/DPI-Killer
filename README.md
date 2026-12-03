@@ -28,7 +28,7 @@ DPI Killer manages [ByeDPI](https://github.com/hufrea/byedpi) (`ciadpi`) and [Sp
 3. Choose ciadpi or SpoofDPI in the menu bar or Settings.
 4. Start the proxy explicitly from the menu bar. Check the active port before connecting another client.
 
-Requires macOS 13 or newer. Version 4.0.4 uses an Apple development signature; it is not notarized. macOS may require first-launch confirmation. Helper setup requires a native administrator confirmation. Direct mode remains available without installing the helper.
+Requires macOS 13 or newer. Release builds use an Apple development signature; they are not notarized. macOS may require first-launch confirmation. Helper setup requires a native administrator confirmation. Direct mode remains available without installing the helper.
 
 ## Features
 
@@ -107,7 +107,7 @@ DPI Killer управляет локальным прокси для обход�
 3. Запустите прокси из строки меню. Само приложение открывается с выключенным прокси.
 4. Для подключения другого клиента используйте `127.0.0.1` и активный порт приложения: он может отличаться от заданного, если тот занят.
 
-Требуется macOS 13 или новее. Версия 4.0.4 подписана сертификатом Apple Development без нотариализации; при первом запуске может потребоваться подтверждение macOS. Установка помощника требует подтверждения администратора. Режим **Напрямую** доступен без помощника.
+Требуется macOS 13 или новее. Релизные сборки подписаны сертификатом Apple Development без нотариализации; при первом запуске может потребоваться подтверждение macOS. Установка помощника требует подтверждения администратора. Режим **Напрямую** доступен без помощника.
 
 ### Настройки и режимы
 
